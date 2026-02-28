@@ -1,0 +1,106 @@
+{
+    "DonatorProxy": {
+        "url": "",
+        "email": "",
+        "pass": ""
+    },
+    "PremiumServerPrice": "",
+    "database": {
+        "host": "",
+        "port": "",
+        "user": "",
+        "pass": "",
+        "db": ""
+    },
+    "DiscordBot": {
+        "Token": "",
+        "ClientId": "",
+        "Prefix": "nc!",
+        "Name": "",
+        "MainGuildId": "",
+        "Roles": {
+            "Owner": "",
+            "CoOwner": "",
+            "StaffManager": "",
+            "SystemAdmin": "",
+            "BotAdmin": "",
+            "Admin": "",
+            "Moderator": "",
+            "Helper": "",
+            "Developer": "",
+            "Staff": "",
+            "NewTicket": "",
+            "BetaTester": "",
+            "Booster": "",
+            "Donator": "",
+            "Client": "",
+            "Member": "",
+            "Bot": "",
+            "TicketBan": "",
+            "Announcements": "",
+            "Changelogs": "",
+            "Giveaways": "",
+            "Polls": "",
+            "GameNights": "",
+            "MovieNights": "",
+            "StaffUpdates": "",
+            "Others": ""
+        }
+    },
+    "Pterodactyl": {
+        "hosturl": "",
+        "apikey": "ptla_TtXnZCsMMaAEbGg0X5qDEtLdU4EQtnifKzOdUBiQUss",
+        "apikeyclient": ""
+    },
+    "Email": {
+        "Host": "",
+        "Port": "",
+        "User": "",
+        "Password": "",
+        "From": ""
+    },
+    "Email2": {
+        "Host": "",
+        "Port": "",
+        "User": "",
+        "Password": "",
+        "From": ""
+    },
+    "Nodes": {
+        "PNode1": "",
+        "Dono1": "",
+        "Dono2": "",
+        "Dono3": "",
+        "Dono4": ""
+    },
+    "Servers": {
+        "US2": "",
+        "PUS1": ""
+    },
+    "Services": {
+        "pteropublic": "",
+        "billingpanel": "",
+        "mailserver": "",
+        "vpspanel": ""
+    },
+    "BannedNames": [
+        "",
+        "",
+        "",
+        "",
+        ""
+    ],
+    "Enabled": {
+        "nodestatsChecker": ""
+    },
+    "DonatorNodes": [
+        "",
+        "",
+        "",
+        ""
+    ],
+    "SentryLogging": {
+        "dsn": "",
+        "environment": ""
+    }
+}
